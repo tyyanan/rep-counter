@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* Спортивная тёмная палитра. Эти цвета доступны как bg-ink, text-lime и так далее. */
+@theme {
+  --color-ink: #0c1117;
+  --color-panel: #151d27;
+  --color-edge: #263241;
+  --color-text: #eef3f8;
+  --color-soft: #9fb0c3;
+  --color-lime: #a3e635;
+  --color-lime-dark: #84cc16;
+  --color-warn: #fbbf24;
+  --color-danger: #fca5a5;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-text);
+}
